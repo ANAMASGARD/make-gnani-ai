@@ -1,3 +1,4 @@
+import { transcribeAudio } from './modules/transcribeAudio.js';
 import { generateSpeech } from './modules/generateSpeech.js';
 
 export const metadata = {
@@ -16,4 +17,4 @@ export interface Module {
   interface: object[];
 }
 
-export const modules: Record<string, Module> = { generateSpeech };
+export const modules: Record<string, Module> = { generateSpeech, transcribeAudio };
