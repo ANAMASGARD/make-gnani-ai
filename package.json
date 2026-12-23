@@ -9,7 +9,9 @@
     "typecheck": "tsc --noEmit",
     "format": "prettier --write .",
     "check": "prettier --check .",
-    "validate": "pnpm run typecheck && pnpm run test && pnpm run check"
+    "validate": "pnpm run typecheck && pnpm run test && pnpm run check && pnpm run validate:app",
+    "build": "tsx scripts/build.ts",
+    "validate:app": "pnpm run build && node .agents/skills/make-custom-apps/references/editor-schemas/validate.mjs dist/app"
   },
   "keywords": [],
   "author": "Gaurav Chaudhary",
@@ -28,6 +30,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
+    "ajv": "^8.20.0",
     "prettier": "^3.10.3",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2",
