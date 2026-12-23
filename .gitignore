@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Local audio
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+
+# Temporary files
+tmp/
+temp/

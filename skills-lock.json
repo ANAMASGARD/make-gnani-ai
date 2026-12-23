@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "make-custom-apps": {
+      "commit": "813823c74c093c5c72cae820249fc029cacdd0aa",
+      "computedHash": "095fbc0c97ace0f554fa58a4ef01557088deca11dfdb75c577de608abb7c35bc",
+      "skillPath": "skills/make-custom-apps/SKILL.md",
+      "source": "integromat/make-apps-skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
