@@ -9,7 +9,7 @@ Check [Custom Apps in EU1](https://eu1.make.com/apps?tab=myapps) first. Confirm 
 3. Paste `base.json` into Base. Create an API key connection labelled **Gnani AI**. Use `connections/gnani/parameters.json` for Parameters and `api.json` for Communication.
 4. Create each entry in `modules/` with the folder name as the identifier. Use its metadata for the label, description and module type. Choose blank initialization and bind the Gnani AI connection. Leave static parameters empty.
 5. Copy each module's `expect.json` into Mappable parameters, `api.json` into Communication and `interface.json` into Interface. Save, reload and compare each section against the build. Metadata files are instructions for editor fields, not source sections.
-6. Refresh the scenario builder. Create a dedicated testing connection and run the manual scenarios. Keep scheduling off.
+6. Refresh the scenario builder. Create a dedicated testing connection and run the [manual scenarios](testing.md). Keep scheduling off.
 
 ## TypeScript SDK
 
