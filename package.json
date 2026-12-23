@@ -11,7 +11,8 @@
     "check": "prettier --check .",
     "validate": "pnpm run typecheck && pnpm run test && pnpm run check && pnpm run validate:app",
     "build": "tsx scripts/build.ts",
-    "validate:app": "pnpm run build && node .agents/skills/make-custom-apps/references/editor-schemas/validate.mjs dist/app"
+    "validate:app": "pnpm run build && node .agents/skills/make-custom-apps/references/editor-schemas/validate.mjs dist/app",
+    "test:live": "tsx scripts/live.ts"
   },
   "keywords": [],
   "author": "Gaurav Chaudhary",
