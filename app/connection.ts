@@ -44,6 +44,7 @@ export const connection = {
       name: 'apiKey',
       label: 'API key',
       type: 'password',
+      editable: true,
       required: true,
       help: 'Create a key in the [Gnani AI dashboard](https://app.gnani.ai/voice). Verification requires Batch read access.',
     },
