@@ -1,0 +1,17 @@
+export const metadata = {
+  name: 'gnani-ai',
+  label: 'Gnani AI',
+  description: 'Transcribe audio, generate natural speech and create text responses with Gnani AI.',
+  connection: { label: 'Gnani AI', type: 'basic' },
+};
+
+export interface Module {
+  label: string;
+  description: string;
+  type: 'action' | 'universal';
+  api: Record<string, unknown>;
+  expect: object[];
+  interface: object[];
+}
+
+export const modules: Record<string, Module> = {};
