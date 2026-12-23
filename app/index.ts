@@ -1,3 +1,4 @@
+import { makeApiCall } from './modules/makeApiCall.js';
 import { createChatCompletion } from './modules/createChatCompletion.js';
 import { transcribeAudio } from './modules/transcribeAudio.js';
 import { generateSpeech } from './modules/generateSpeech.js';
@@ -22,4 +23,5 @@ export const modules: Record<string, Module> = {
   generateSpeech,
   transcribeAudio,
   createChatCompletion,
+  makeApiCall,
 };
