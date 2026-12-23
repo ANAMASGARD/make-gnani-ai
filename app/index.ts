@@ -5,6 +5,7 @@ import { generateSpeech } from './modules/generateSpeech.js';
 
 export const metadata = {
   name: 'gnani-ai',
+  theme: '#1e1e1e',
   label: 'Gnani AI',
   description: 'Transcribe audio, generate natural speech and create text responses with Gnani AI.',
   connection: { label: 'Gnani AI', type: 'basic' },

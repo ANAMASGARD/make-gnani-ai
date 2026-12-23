@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gnani-wordmark-white.png">
+  <img src="assets/gnani-wordmark-black.png" width="150" alt="Gnani AI">
+</picture>
+
 # Gnani AI for Make.com
 
 A community-developed integration bringing Gnani AI's
