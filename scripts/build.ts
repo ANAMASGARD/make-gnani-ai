@@ -1,4 +1,4 @@
-import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { base, connection } from '../app/connection.js';
 import { metadata, modules } from '../app/index.js';
@@ -14,6 +14,7 @@ function write(section: string, value: unknown) {
 
 write('base', base);
 write('metadata', metadata);
+copyFileSync('assets/gnani.png', join(root, 'icon.png'));
 write('connections/gnani/api', connection.api);
 write('connections/gnani/parameters', connection.parameters);
 
