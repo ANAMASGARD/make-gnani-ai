@@ -1,3 +1,5 @@
+import { generateSpeech } from './modules/generateSpeech.js';
+
 export const metadata = {
   name: 'gnani-ai',
   label: 'Gnani AI',
@@ -14,4 +16,4 @@ export interface Module {
   interface: object[];
 }
 
-export const modules: Record<string, Module> = {};
+export const modules: Record<string, Module> = { generateSpeech };
