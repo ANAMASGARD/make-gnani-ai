@@ -1,3 +1,4 @@
+import { createChatCompletion } from './modules/createChatCompletion.js';
 import { transcribeAudio } from './modules/transcribeAudio.js';
 import { generateSpeech } from './modules/generateSpeech.js';
 
@@ -17,4 +18,8 @@ export interface Module {
   interface: object[];
 }
 
-export const modules: Record<string, Module> = { generateSpeech, transcribeAudio };
+export const modules: Record<string, Module> = {
+  generateSpeech,
+  transcribeAudio,
+  createChatCompletion,
+};
